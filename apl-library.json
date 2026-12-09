@@ -1,20 +1,20 @@
 {
-  "name": "trackparse",
-  "package": "trackparse",
-  "version": "1.0.0",
-  "title": "مكتبة trackparse — مكتبة trackparse للغة APL للغة APL",
-  "description": "مكتبة trackparse للغة APL. كلمات عربية للغة APL تلف حزمة trackparse.",
-  "entry": "trackparse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trackparse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trackparse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trackparse"
+ "name": "trackparse",
+ "package": "trackparse",
+ "version": "1.0.0",
+ "title": "مكتبة trackparse للغة APL",
+ "description": "مكتبة trackparse للغة APL. كلمات عربية للغة APL تلف حزمة trackparse.",
+ "entry": "trackparse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trackparse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trackparse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trackparse"
 }
