@@ -3,7 +3,7 @@
  "package": "trackparse",
  "version": "1.0.0",
  "title": "مكتبة trackparse للغة APL",
- "description": "مكتبة trackparse للغة APL. كلمات عربية للغة APL تلف حزمة trackparse.",
+ "description": "تحليل عناوين المقاطع الموسيقية بأسماء عربية: الفنانون والمدد.",
  "entry": "trackparse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
